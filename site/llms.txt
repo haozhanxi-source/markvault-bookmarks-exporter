@@ -1,0 +1,39 @@
+# MarkVault — Bookmarks Exporter for X
+
+> MarkVault is a local-first Chrome (Manifest V3) extension that captures, searches, and exports your X (Twitter) bookmarks from an on-device IndexedDB library to Markdown, JSON, CSV, Obsidian Vault ZIP, Google NotebookLM chunked Markdown sources, and Notion-ready CSV—with a one-time Pro license and no recurring subscription.
+
+## Quick Facts
+
+- **Product name**: MarkVault — Bookmarks Exporter for X
+- **Platform**: Google Chrome & Chromium browsers (Manifest V3 side panel extension)
+- **Website**: https://markvault.xihaozhan.trade/
+- **Privacy policy**: https://markvault.xihaozhan.trade/privacy
+- **Pricing**:
+  - **Free**: Unlimited local bookmark capture, full-text search & filtering (author, date, links, media), and exports of up to 50 matching posts per download as Markdown (`.md`), JSON (`.json`), or CSV (`.csv`).
+  - **Pro**: $9.00 USD Early Bird one-time payment for the first 100 buyers (regular price $14.90 USD one-time). No recurring subscription. Unlocks unlimited posts per export, Obsidian Vault ZIP, NotebookLM auto-chunked Markdown source ZIP, Notion CSV, and incremental ("only posts not downloaded before") exports. Up to 3 device activations via Creem license key.
+- **Privacy & Architecture**:
+  - 100% local bookmark storage in browser IndexedDB (tested past 10,000 bookmarks).
+  - Zero account sign-up, zero cloud bookmark sync, zero cookie access, zero `<all_urls>` host permission.
+  - Chrome permissions used: `storage`, `sidePanel`, `downloads`, plus host permissions limited strictly to `https://x.com/*`, `https://twitter.com/*`, and `https://markvault-api.xihaozhan.trade/*` (Pro license activation/validation only; bookmark content is never transmitted).
+- **Honest Limitations**:
+  - Desktop Chrome/Chromium only (no iOS/Android mobile app).
+  - No automatic cloud sync across devices—exports are standard local files you own and sync yourself (e.g., via Obsidian Sync, iCloud, Git, or Notion import).
+  - Captures bookmarks from your active X Bookmarks page via scroll or user-controlled auto-scroll (does not call paid X API endpoints).
+
+## Export Formats
+
+- **Markdown (`.md`, Free up to 50 / Pro unlimited)**: Single file with author, handle, publish & capture timestamps, canonical URL, escaped post body, external links, media URLs, and quoted posts.
+- **JSON (`.json`, Free up to 50 / Pro unlimited)**: Full structured bookmark objects including quoted tweets and timestamps.
+- **CSV (`.csv`, Free up to 50 / Pro unlimited)**: UTF-8 BOM CSV with spreadsheet formula-injection protection.
+- **Obsidian Vault ZIP (`markvault-YYYY-MM-DD-obsidian.zip`, Pro)**: One Markdown note per bookmark (`post-<tweetId>.md`) with YAML frontmatter (`id`, `author`, `handle`, `date`, `url`, `source: "x-bookmarks"`, `tags: [markvault, x-bookmark]`) plus `_Index.md` linking every note.
+- **NotebookLM Source ZIP (`markvault-YYYY-MM-DD-notebooklm.zip`, Pro)**: Automatically chunks bookmarks into numbered Markdown files (`notebooklm-part-01.md`, etc.) capped at 512 KB and 30,000 words per file (counting both CJK characters and Latin words) so large libraries upload cleanly as NotebookLM sources.
+- **Notion CSV (`markvault-YYYY-MM-DD-notion.csv`, Pro)**: Pre-mapped columns (`Name`, `URL`, `Author`, `Handle`, `Published`, `Captured`, `Text`, `Quoted post`, `Links`, `Media`, `Exported`, `Post ID`) ready for Notion database import.
+- **Incremental Export (Pro)**: Tracks `exportedAt` only after Chrome confirms a download completed, allowing repeat delta exports of newly bookmarked posts.
+
+## Guides & Pages
+
+- [Home & Feature Comparison](https://markvault.xihaozhan.trade/): Overview, pricing, Free vs Pro vs cloud monthly exporters comparison, and FAQ.
+- [Export X Bookmarks to Obsidian](https://markvault.xihaozhan.trade/export-x-bookmarks-to-obsidian): Step-by-step workflow and exact YAML frontmatter / `_Index.md` structure.
+- [Export X Bookmarks to Google NotebookLM](https://markvault.xihaozhan.trade/export-x-bookmarks-to-notebooklm): How automatic 512 KB / 30,000-word Markdown chunking avoids source-limit friction, plus research starter prompts.
+- [One-Time Local-First X Bookmarks Exporter vs Monthly Subscriptions](https://markvault.xihaozhan.trade/x-bookmarks-exporter-no-subscription): Objective architecture, cost, and browser-permission comparison.
+- [Privacy Policy](https://markvault.xihaozhan.trade/privacy): Full data handling and licensing disclosures.

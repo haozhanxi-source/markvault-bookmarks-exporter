@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>X Bookmarks Exporter Without a Subscription: Local-First vs Cloud Tools — MarkVault</title>
+  <meta name="description" content="Compare one-time local-first Chrome X bookmark exporters like MarkVault ($9 once) against $5-$10/month cloud bookmark managers: cost, privacy, permissions, and honest tradeoffs.">
+  <link rel="canonical" href="https://markvault.xihaozhan.trade/x-bookmarks-exporter-no-subscription">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="X Bookmarks Exporter Without a Subscription: Local-First vs Cloud Tools">
+  <meta property="og:description" content="An honest architectural comparison of one-time local-first Chrome exporters vs recurring cloud X bookmark tools.">
+  <meta property="og:url" content="https://markvault.xihaozhan.trade/x-bookmarks-exporter-no-subscription">
+  <link rel="stylesheet" href="/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "X Bookmarks Exporter Without a Subscription: Local-First vs Cloud Tools",
+    "description": "Objective comparison of one-time local-first Chrome X bookmark exporters versus monthly cloud bookmark SaaS tools across cost, privacy, browser permissions, and export formats.",
+    "author": {
+      "@type": "Organization",
+      "name": "MarkVault"
+    },
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Primary">
+      <a class="wordmark" href="/">MarkVault</a>
+      <div class="nav-links">
+        <a href="/#plans">Plans</a>
+        <a href="/#compare">Compare</a>
+        <a href="/#guides">Guides</a>
+        <a href="/privacy">Privacy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap article-wrap">
+    <p class="breadcrumb"><a href="/">Home</a> / One-time local exporter vs monthly subscriptions</p>
+    <h1>X bookmarks exporter without a subscription: local-first vs cloud tools</h1>
+    <p>If you only want to back up, search, and export your X (Twitter) bookmarks into Obsidian, NotebookLM, Notion, or plain Markdown/JSON/CSV, paying $5–$10 every month forever rarely makes sense. Here is the real difference between the two architectures so you can pick the right one for your workflow.</p>
+
+    <h2>1. Cost over 2 years</h2>
+    <ul>
+      <li><strong>Cloud monthly bookmark managers ($5–$10/month)</strong>: $120 to $240 over two years—and if you cancel, you often lose automated sync or access to hosted organization features.</li>
+      <li><strong>MarkVault Free ($0)</strong>: Unlimited local capture, full-text search, and exports up to 50 matching posts per download in Markdown, JSON, or CSV.</li>
+      <li><strong>MarkVault Pro ($9.00 early bird once for first 100 buyers; regular $14.90 once)</strong>: Pay once, no recurring charge, up to 3 activations, unlimited exports including Obsidian Vault ZIP, NotebookLM auto-chunked Markdown ZIP, Notion CSV, and incremental exports.</li>
+    </ul>
+
+    <h2>2. Privacy and Chrome permission checklist</h2>
+    <p>Before installing any X bookmark extension, check its Manifest V3 permissions in Chrome:</p>
+    <ul>
+      <li><strong>Avoid <code>&lt;all_urls&gt;</code></strong>: A bookmark exporter only needs access to <code>x.com</code> and <code>twitter.com</code>, not every bank or email tab you open.</li>
+      <li><strong>Avoid <code>cookies</code> permission</strong>: Reading raw session cookies gives an extension far more power than reading the bookmarks page already open in your tab.</li>
+      <li><strong>Check where data is stored</strong>: MarkVault keeps your entire bookmark library inside local browser IndexedDB with zero account registration. The only off-device request happens if you activate a Pro license key, which sends only license credentials (never bookmark content) via a Cloudflare Worker to Creem.</li>
+    </ul>
+
+    <h2>3. When you SHOULD choose a cloud monthly tool instead</h2>
+    <p>To be candid, a local-first Chrome extension is not for everyone. A hosted monthly service is the better fit if you need:</p>
+    <ul>
+      <li>A native iOS/Android mobile app with automatic background sync of new X bookmarks;</li>
+      <li>Shared team folders or public web collections hosted on someone else’s servers;</li>
+      <li>Hands-off scheduled cloud sync directly into Notion or Readwise without opening Chrome.</li>
+    </ul>
+
+    <h2>4. When MarkVault is the cleaner choice</h2>
+    <ul>
+      <li>You already live in <strong>Obsidian</strong>, <strong>Google NotebookLM</strong>, <strong>Notion</strong>, or local Markdown/JSON files and just want a fast, reliable export bridge.</li>
+      <li>You do not want another $7/month subscription for a utility you run once a week or once a month.</li>
+      <li>You want strict minimal permissions and full local ownership of your bookmark library.</li>
+    </ul>
+
+    <p><a class="cta" href="/#plans">See MarkVault Free &amp; Pro</a> &nbsp; <a href="/export-x-bookmarks-to-obsidian">Read the Obsidian guide</a></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <small>MarkVault — Local-first X Bookmarks Exporter for Chrome.</small>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/privacy">Privacy policy</a>
+        <a href="/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

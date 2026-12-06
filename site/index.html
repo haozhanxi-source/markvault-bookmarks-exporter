@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>MarkVault — Local-First X Bookmarks Exporter for Chrome (Obsidian, NotebookLM, Notion)</title>
+  <meta name="description" content="Save, search, and export your X (Twitter) bookmarks locally in Chrome. Export Markdown, JSON, CSV, Obsidian Vault ZIP, NotebookLM chunked sources, and Notion CSV—one-time Pro license, no subscription.">
+  <link rel="canonical" href="https://markvault.xihaozhan.trade/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MarkVault — Local-First X Bookmarks Exporter for Chrome">
+  <meta property="og:description" content="Search and export X bookmarks from a private local Chrome library to Obsidian, NotebookLM, Notion, Markdown, JSON, and CSV. One-time Pro license, zero subscription.">
+  <meta property="og:url" content="https://markvault.xihaozhan.trade/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="MarkVault — Local-First X Bookmarks Exporter for Chrome">
+  <meta name="twitter:description" content="Private local X bookmarks library in Chrome. Export to Obsidian Vault ZIP, NotebookLM Markdown sources, Notion CSV, Markdown, JSON, or CSV. $9 one-time early bird, no subscription.">
+  <link rel="stylesheet" href="/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "MarkVault — Bookmarks Exporter for X",
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Chrome, Chromium (Windows, macOS, Linux)",
+        "url": "https://markvault.xihaozhan.trade/",
+        "description": "Local-first Chrome Manifest V3 extension that saves X (Twitter) bookmarks to an on-device IndexedDB library for full-text search and export to Markdown, JSON, CSV, Obsidian Vault ZIP, NotebookLM chunked Markdown sources, and Notion CSV.",
+        "featureList": [
+          "100% local IndexedDB bookmark library in Chrome",
+          "Passive scroll capture and user-controlled auto-scroll on X Bookmarks",
+          "Full-text search and filters by author, publish date, links, and media",
+          "Free Markdown, JSON, and CSV export up to 50 posts per download",
+          "Pro Obsidian Vault ZIP with per-post YAML frontmatter and _Index.md",
+          "Pro NotebookLM auto-chunked Markdown source ZIP (512 KB / 30,000 words per file)",
+          "Pro Notion-ready CSV and incremental delta exports",
+          "Zero account sign-up, zero cloud bookmark storage, zero cookie permission"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "MarkVault Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "MarkVault Pro (Early Bird One-Time, first 100 buyers; regular $14.90)",
+            "price": "9.00",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does MarkVault upload my X bookmarks or require an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. MarkVault stores your captured bookmarks locally in your browser's IndexedDB. It has no user account, no cloud bookmark sync, and no cookie access permission. If you activate Pro, only the license key and installation ID are sent through a Cloudflare Worker to Creem for activation and validation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does MarkVault export X bookmarks to Obsidian?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MarkVault Pro generates a ZIP archive (markvault-YYYY-MM-DD-obsidian.zip) containing one plain Markdown note per bookmark (post-<tweetId>.md) with YAML frontmatter (id, author, handle, date, url, source, tags), quoted post text, links, media URLs, and a clickable _Index.md file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does MarkVault prepare X bookmarks for Google NotebookLM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MarkVault Pro bundles your selected bookmarks into numbered Markdown files (notebooklm-part-01.md, notebooklm-part-02.md, etc.) capped at 512 KB and 30,000 words per file so you can unzip and upload a large library into NotebookLM without creating hundreds of tiny sources."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is MarkVault Pro a monthly subscription or a one-time purchase?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MarkVault Pro is a one-time purchase with no recurring subscription: $9.00 USD early bird for the first 100 buyers (regular price $14.90 USD), covering up to 3 device activations via a perpetual Creem license key."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in MarkVault Free vs Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free includes unlimited local bookmark capture, full-text search, filtering by author/date/links/media, and exports of up to 50 matching posts per download as Markdown, JSON, or CSV. Pro unlocks unlimited posts per export, Obsidian Vault ZIP, NotebookLM source ZIP, Notion CSV, and incremental exports."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What Chrome permissions does MarkVault request?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MarkVault uses only storage, sidePanel, downloads, and host permissions restricted to x.com, twitter.com, and markvault-api.xihaozhan.trade for Pro license checks. It does not request <all_urls> or cookies."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Primary">
+      <a class="wordmark" href="/">MarkVault</a>
+      <div class="nav-links">
+        <a href="#plans">Plans</a>
+        <a href="#compare">Compare</a>
+        <a href="#guides">Guides</a>
+        <a href="#faq">FAQ</a>
+        <a href="/privacy">Privacy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="intro">
+        <h1 id="hero-title">Keep your X bookmarks.</h1>
+        <p>Save the posts you’ve bookmarked to a private, searchable Chrome library on your device. Export to Markdown, JSON, CSV, Obsidian Vault ZIP, Google NotebookLM sources, or Notion CSV—with a one-time Pro license and no monthly subscription.</p>
+        <div class="hero-actions">
+          <a class="cta" href="#plans">Compare Free and Pro</a>
+          <a class="cta secondary" href="#guides">Read export guides</a>
+        </div>
+      </div>
+      <div class="preview" aria-label="Sample local library">
+        <div>
+          <h3>Local Chrome library</h3>
+          <p><strong>100% on-device IndexedDB</strong><br><small>Zero cloud sync · Zero cookie access · Zero account</small></p>
+          <p><strong>Free</strong>: Markdown, JSON &amp; CSV (up to 50 posts/export)</p>
+          <p><strong>Pro ($9 once)</strong>: Unlimited · Obsidian ZIP · NotebookLM ZIP · Notion CSV · Incremental</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="plans" aria-labelledby="plans-title">
+      <h2 id="plans-title">Choose your export tools</h2>
+      <p class="section-lead">Start free with unlimited local capture and search. Upgrade once if you need full-library exports, Obsidian notes, NotebookLM bundles, Notion CSV, or incremental downloads.</p>
+      <div class="plans-grid">
+        <article class="tier">
+          <h3>Free</h3>
+          <p>No account required.</p>
+          <ul>
+            <li>Unlimited local capture and full-text search in Chrome</li>
+            <li>Filter by author, publish date, external links, and media</li>
+            <li>Up to 50 posts per Markdown, JSON, or CSV download</li>
+          </ul>
+        </article>
+        <article class="tier">
+          <h3>Pro · $9 Early Bird One-Time</h3>
+          <p>Regular price <s>$14.9</s>. First 100 buyers. Up to 3 activations.</p>
+          <p>No subscription. Pay once instead of recurring monthly bookmark manager fees.</p>
+          <ul>
+            <li>Unlimited posts per download</li>
+            <li>Obsidian Vault ZIP (per-post YAML frontmatter + <code>_Index.md</code>)</li>
+            <li>NotebookLM auto-chunked Markdown source ZIP (512 KB / 30k words per part)</li>
+            <li>Notion-compatible CSV &amp; incremental (“only posts not downloaded before”) exports</li>
+          </ul>
+          <!-- Add your production Creem checkout href and remove aria-disabled. -->
+          <a class="cta" id="buy-pro" aria-disabled="true">Buy Pro</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" id="compare" aria-labelledby="compare-title">
+      <h2 id="compare-title">How MarkVault compares</h2>
+      <p class="section-lead">An honest architectural comparison between local-first Chrome export and typical cloud-hosted monthly X bookmark managers.</p>
+      <div tabindex="0" role="region" aria-labelledby="compare-caption" class="table-wrapper">
+        <table class="compare-table">
+          <caption id="compare-caption">MarkVault Free, MarkVault Pro, and typical cloud monthly X bookmark tools</caption>
+          <thead>
+            <tr>
+              <th scope="col">Capability</th>
+              <th scope="col">MarkVault Free</th>
+              <th scope="col">MarkVault Pro</th>
+              <th scope="col">Typical Cloud Monthly Tools</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Pricing model</th>
+              <td>$0 forever</td>
+              <td>$9 early bird once (regular $14.90, no subscription)</td>
+              <td>Usually $5–$10/month ($60–$120/year)</td>
+            </tr>
+            <tr>
+              <th scope="row">Where bookmarks live</th>
+              <td>Local Chrome IndexedDB on your device</td>
+              <td>Local Chrome IndexedDB + local exported files</td>
+              <td>Third-party cloud servers</td>
+            </tr>
+            <tr>
+              <th scope="row">Account or X OAuth login</th>
+              <td>None required</td>
+              <td>License key only (Creem checkout)</td>
+              <td>Account sign-up and often X OAuth/API sync</td>
+            </tr>
+            <tr>
+              <th scope="row">Browser permissions</th>
+              <td><code>storage</code>, <code>sidePanel</code>, <code>downloads</code>, X/Twitter hosts only</td>
+              <td>Same + license proxy host (no bookmark data sent)</td>
+              <td>Varies; some require broad host or cookie permissions</td>
+            </tr>
+            <tr>
+              <th scope="row">Obsidian Vault ZIP</th>
+              <td>Not included (single Markdown up to 50 posts)</td>
+              <td>Yes — 1 note per post, YAML frontmatter, <code>_Index.md</code></td>
+              <td>Often behind higher-tier sync plans</td>
+            </tr>
+            <tr>
+              <th scope="row">NotebookLM source ZIP</th>
+              <td>Not included</td>
+              <td>Yes — auto-chunked at 512 KB / 30,000 words per file</td>
+              <td>Rarely built-in; usually requires manual splitting</td>
+            </tr>
+            <tr>
+              <th scope="row">Notion CSV &amp; incremental export</th>
+              <td>Standard CSV (up to 50 posts)</td>
+              <td>Yes — Notion columns + completed-download tracking</td>
+              <td>Usually cloud integration / API sync</td>
+            </tr>
+            <tr>
+              <th scope="row">Cross-device cloud sync &amp; mobile app</th>
+              <td>No (desktop Chrome only)</td>
+              <td>No — sync exported files with Obsidian/iCloud/Git yourself</td>
+              <td>Yes (main reason to pick a cloud tool)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="band" id="guides" aria-labelledby="guides-title">
+      <h2 id="guides-title">Workflow guides</h2>
+      <p class="section-lead">Exact file formats, constraints, and step-by-step workflows for turning X bookmarks into a permanent knowledge base.</p>
+      <div class="guides-grid">
+        <article class="guide-card">
+          <h3>Export X bookmarks to Obsidian</h3>
+          <p>See the exact YAML frontmatter, <code>post-&lt;id&gt;.md</code> layout, quoted posts, and <code>_Index.md</code> structure generated by MarkVault.</p>
+          <a href="/export-x-bookmarks-to-obsidian">Read Obsidian guide</a>
+        </article>
+        <article class="guide-card">
+          <h3>Export X bookmarks to NotebookLM</h3>
+          <p>Why raw JSON and hundreds of tiny files hurt NotebookLM workflows, and how 512 KB / 30k-word Markdown chunking solves it.</p>
+          <a href="/export-x-bookmarks-to-notebooklm">Read NotebookLM guide</a>
+        </article>
+        <article class="guide-card">
+          <h3>One-time local exporter vs subscriptions</h3>
+          <p>When a $9 local-first Chrome extension beats a $5–$10/month cloud bookmark tool—and when a cloud tool is actually the better fit.</p>
+          <a href="/x-bookmarks-exporter-no-subscription">Read comparison guide</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="band accordion" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <details>
+        <summary>Does MarkVault upload my X bookmarks or require an account?</summary>
+        <div class="answer">No. Bookmark capture, search, and file generation run entirely inside Chrome on your device using IndexedDB. MarkVault has no user account, no cloud bookmark storage, and no cookie access permission. If you activate Pro, only your license key and installation ID are forwarded through <code>markvault-api.xihaozhan.trade</code> to Creem for activation and validation.</div>
+      </details>
+      <details>
+        <summary>How does MarkVault export X bookmarks to Obsidian?</summary>
+        <div class="answer">MarkVault Pro exports a ZIP archive (<code>markvault-YYYY-MM-DD-obsidian.zip</code>) with one Markdown file per bookmark (<code>post-&lt;tweetId&gt;.md</code>), YAML frontmatter (<code>id</code>, <code>author</code>, <code>handle</code>, <code>date</code>, <code>url</code>, <code>source: "x-bookmarks"</code>, <code>tags: [markvault, x-bookmark]</code>), quoted post content, links, media URLs, and an <code>_Index.md</code> directory note.</div>
+      </details>
+      <details>
+        <summary>How does MarkVault prepare X bookmarks for Google NotebookLM?</summary>
+        <div class="answer">Instead of dumping 1,000 tiny files or one oversized blob, MarkVault Pro packs your selected bookmarks into numbered Markdown files (<code>notebooklm-part-01.md</code>, <code>notebooklm-part-02.md</code>, etc.) capped at 512 KB and 30,000 words per file (counting both CJK characters and Latin words). Unzip the archive and upload the numbered Markdown files directly as NotebookLM sources.</div>
+      </details>
+      <details>
+        <summary>Is MarkVault Pro a subscription or a one-time purchase?</summary>
+        <div class="answer">One-time purchase, zero recurring fees. The first 100 buyers pay $9.00 USD early bird once (regular price $14.90 USD once) via Creem, including a perpetual license key for up to 3 device activations and a 14-day offline validation grace cache.</div>
+      </details>
+      <details>
+        <summary>How does incremental export avoid skipping bookmarks if I cancel a download?</summary>
+        <div class="answer">MarkVault listens to Chrome’s download completion event and only stamps <code>exportedAt</code> on those bookmarks after the file actually finishes saving to disk. If you cancel the Save dialog, those posts remain eligible for your next incremental export.</div>
+      </details>
+      <details>
+        <summary>What Chrome permissions does MarkVault use?</summary>
+        <div class="answer">Only <code>storage</code>, <code>sidePanel</code>, <code>downloads</code>, and host permissions limited to <code>https://x.com/*</code>, <code>https://twitter.com/*</code>, and <code>https://markvault-api.xihaozhan.trade/*</code> (Pro license checks only). No <code>&lt;all_urls&gt;</code>, no <code>cookies</code>, no <code>tabs</code> history scraping.</div>
+      </details>
+    </section>
+
+    <section class="band privacy" id="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Your library stays on this device.</h2>
+      <p>MarkVault saves, searches, and exports your bookmarks locally. Creem handles checkout. Pro activation and license checks use a Cloudflare Worker that forwards only license details to Creem. Bookmark content stays on your device unless you choose to share a downloaded file.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <small>MarkVault is an independent Chrome extension and is not affiliated with X, Google, Obsidian, or Notion.</small>
+      <div class="nav-links">
+        <a href="/privacy">Privacy policy</a>
+        <a href="/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
