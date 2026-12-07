@@ -1,5 +1,7 @@
 # MarkVault — Local-First Bookmarks Exporter for X (Chrome Extension)
 
+**Install on Chrome Web Store (Free):** [https://chromewebstore.google.com/detail/ehomhgpliodnaonkccplnejhligfilco](https://chromewebstore.google.com/detail/ehomhgpliodnaonkccplnejhligfilco)  
+**Buy Pro ($9 Early Bird One-Time):** [https://www.creem.io/product/prod_1fZkxKFXcorJGZPtc4DOPk?discount_code=EARLYBIRD](https://www.creem.io/product/prod_1fZkxKFXcorJGZPtc4DOPk?discount_code=EARLYBIRD)  
 **Website:** [https://markvault.xihaozhan.trade/](https://markvault.xihaozhan.trade/)  
 **Privacy Policy:** [https://markvault.xihaozhan.trade/privacy](https://markvault.xihaozhan.trade/privacy)  
 **Machine-Readable Summary:** [llms.txt](https://markvault.xihaozhan.trade/llms.txt)

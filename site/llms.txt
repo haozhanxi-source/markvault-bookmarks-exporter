@@ -7,6 +7,8 @@
 - **Product name**: MarkVault — Bookmarks Exporter for X
 - **Platform**: Google Chrome & Chromium browsers (Manifest V3 side panel extension)
 - **Website**: https://markvault.xihaozhan.trade/
+- **Chrome Web Store**: https://chromewebstore.google.com/detail/ehomhgpliodnaonkccplnejhligfilco
+- **Pro Checkout ($9 Early Bird One-Time)**: https://www.creem.io/product/prod_1fZkxKFXcorJGZPtc4DOPk?discount_code=EARLYBIRD
 - **Privacy policy**: https://markvault.xihaozhan.trade/privacy
 - **Pricing**:
   - **Free**: Unlimited local bookmark capture, full-text search & filtering (author, date, links, media), and exports of up to 50 matching posts per download as Markdown (`.md`), JSON (`.json`), or CSV (`.csv`).
