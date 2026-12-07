@@ -1,10 +1,10 @@
-# MarkVault — Bookmarks Exporter for X
+# PostCrate — X Bookmarks Exporter
 
-> MarkVault is a local-first Chrome (Manifest V3) extension that captures, searches, and exports your X (Twitter) bookmarks from an on-device IndexedDB library to Markdown, JSON, CSV, Obsidian Vault ZIP, Google NotebookLM chunked Markdown sources, and Notion-ready CSV—with a one-time Pro license and no recurring subscription.
+> PostCrate is a local-first Chrome (Manifest V3) extension that captures, searches, and exports your X (Twitter) bookmarks from an on-device IndexedDB library to Markdown, JSON, CSV, Obsidian Vault ZIP, Google NotebookLM chunked Markdown sources, and Notion-ready CSV—with a one-time Pro license and no recurring subscription.
 
 ## Quick Facts
 
-- **Product name**: MarkVault — Bookmarks Exporter for X
+- **Product name**: PostCrate — X Bookmarks Exporter
 - **Platform**: Google Chrome & Chromium browsers (Manifest V3 side panel extension)
 - **Website**: https://markvault.xihaozhan.trade/
 - **Chrome Web Store**: https://chromewebstore.google.com/detail/ehomhgpliodnaonkccplnejhligfilco
@@ -27,9 +27,9 @@
 - **Markdown (`.md`, Free up to 50 / Pro unlimited)**: Single file with author, handle, publish & capture timestamps, canonical URL, escaped post body, external links, media URLs, and quoted posts.
 - **JSON (`.json`, Free up to 50 / Pro unlimited)**: Full structured bookmark objects including quoted tweets and timestamps.
 - **CSV (`.csv`, Free up to 50 / Pro unlimited)**: UTF-8 BOM CSV with spreadsheet formula-injection protection.
-- **Obsidian Vault ZIP (`markvault-YYYY-MM-DD-obsidian.zip`, Pro)**: One Markdown note per bookmark (`post-<tweetId>.md`) with YAML frontmatter (`id`, `author`, `handle`, `date`, `url`, `source: "x-bookmarks"`, `tags: [markvault, x-bookmark]`) plus `_Index.md` linking every note.
-- **NotebookLM Source ZIP (`markvault-YYYY-MM-DD-notebooklm.zip`, Pro)**: Automatically chunks bookmarks into numbered Markdown files (`notebooklm-part-01.md`, etc.) capped at 512 KB and 30,000 words per file (counting both CJK characters and Latin words) so large libraries upload cleanly as NotebookLM sources.
-- **Notion CSV (`markvault-YYYY-MM-DD-notion.csv`, Pro)**: Pre-mapped columns (`Name`, `URL`, `Author`, `Handle`, `Published`, `Captured`, `Text`, `Quoted post`, `Links`, `Media`, `Exported`, `Post ID`) ready for Notion database import.
+- **Obsidian Vault ZIP (`postcrate-YYYY-MM-DD-obsidian.zip`, Pro)**: One Markdown note per bookmark (`post-<tweetId>.md`) with YAML frontmatter (`id`, `author`, `handle`, `date`, `url`, `source: "x-bookmarks"`, `tags: [postcrate, x-bookmark]`) plus `_Index.md` linking every note.
+- **NotebookLM Source ZIP (`postcrate-YYYY-MM-DD-notebooklm.zip`, Pro)**: Automatically chunks bookmarks into numbered Markdown files (`notebooklm-part-01.md`, etc.) capped at 512 KB and 30,000 words per file (counting both CJK characters and Latin words) so large libraries upload cleanly as NotebookLM sources.
+- **Notion CSV (`postcrate-YYYY-MM-DD-notion.csv`, Pro)**: Pre-mapped columns (`Name`, `URL`, `Author`, `Handle`, `Published`, `Captured`, `Text`, `Quoted post`, `Links`, `Media`, `Exported`, `Post ID`) ready for Notion database import.
 - **Incremental Export (Pro)**: Tracks `exportedAt` only after Chrome confirms a download completed, allowing repeat delta exports of newly bookmarked posts.
 
 ## Guides & Pages

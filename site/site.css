@@ -148,8 +148,8 @@ h3 { font-size: 1.05rem; line-height: 1.3; }
   border-collapse: separate;
   border-spacing: 0;
   font-size: 0.95rem;
-  --label-2: "MarkVault Free";
-  --label-3: "MarkVault Pro ($9 once)";
+  --label-2: "PostCrate Free";
+  --label-3: "PostCrate Pro ($9 once)";
   --label-4: "Typical Cloud Monthly Tools";
 }
 .compare-table caption {

@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>How to Export X Bookmarks to Google NotebookLM (Auto-Chunked Markdown) — MarkVault</title>
-  <meta name="description" content="Turn hundreds or thousands of X (Twitter) bookmarks into Google NotebookLM sources without hitting per-source limits. MarkVault auto-chunks Markdown files at 512 KB / 30,000 words locally in Chrome.">
+  <title>How to Export X Bookmarks to Google NotebookLM (Auto-Chunked Markdown) — PostCrate</title>
+  <meta name="description" content="Turn hundreds or thousands of X (Twitter) bookmarks into Google NotebookLM sources without hitting per-source limits. PostCrate auto-chunks Markdown files at 512 KB / 30,000 words locally in Chrome.">
   <link rel="canonical" href="https://markvault.xihaozhan.trade/export-x-bookmarks-to-notebooklm">
   <meta property="og:type" content="article">
   <meta property="og:title" content="How to Export X Bookmarks to Google NotebookLM">
@@ -16,18 +16,18 @@
   {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "name": "How to Import X Bookmarks into Google NotebookLM Using MarkVault",
+    "name": "How to Import X Bookmarks into Google NotebookLM Using PostCrate",
     "description": "Export X (Twitter) bookmarks locally in Chrome as auto-chunked numbered Markdown source files sized for Google NotebookLM.",
     "step": [
       {
         "@type": "HowToStep",
-        "name": "Capture and filter bookmarks in MarkVault",
-        "text": "Open https://x.com/i/bookmarks in Chrome, capture posts locally with MarkVault, and optionally filter by topic keyword, author, or date range."
+        "name": "Capture and filter bookmarks in PostCrate",
+        "text": "Open https://x.com/i/bookmarks in Chrome, capture posts locally with PostCrate, and optionally filter by topic keyword, author, or date range."
       },
       {
         "@type": "HowToStep",
         "name": "Export NotebookLM Source ZIP",
-        "text": "Select NotebookLM Source ZIP in MarkVault Pro and click Download to generate numbered Markdown files capped at 512 KB and 30,000 words each."
+        "text": "Select NotebookLM Source ZIP in PostCrate Pro and click Download to generate numbered Markdown files capped at 512 KB and 30,000 words each."
       },
       {
         "@type": "HowToStep",
@@ -41,7 +41,7 @@
 <body>
   <header>
     <nav class="wrap" aria-label="Primary">
-      <a class="wordmark" href="/">MarkVault</a>
+      <a class="wordmark" href="/">PostCrate</a>
       <div class="nav-links">
         <a href="/#plans">Plans</a>
         <a href="/#compare">Compare</a>
@@ -58,21 +58,21 @@
 
     <div class="callout">
       <strong>The problem with raw exports:</strong>
-      <p>If you export 800 bookmarks as 800 separate files, you blow past NotebookLM’s source count limit. If you dump raw JSON, noisy metadata wastes context and hurts citation quality. <strong>MarkVault Pro</strong> packs your bookmarks into clean, numbered Markdown files (<code>notebooklm-part-01.md</code>, <code>notebooklm-part-02.md</code>, …) automatically capped at <strong>512 KB and 30,000 words per file</strong>.</p>
+      <p>If you export 800 bookmarks as 800 separate files, you blow past NotebookLM’s source count limit. If you dump raw JSON, noisy metadata wastes context and hurts citation quality. <strong>PostCrate Pro</strong> packs your bookmarks into clean, numbered Markdown files (<code>notebooklm-part-01.md</code>, <code>notebooklm-part-02.md</code>, …) automatically capped at <strong>512 KB and 30,000 words per file</strong>.</p>
     </div>
 
-    <h2>How MarkVault’s NotebookLM chunker works</h2>
+    <h2>How PostCrate’s NotebookLM chunker works</h2>
     <ul>
       <li><strong>Clean Markdown structure</strong>: Every post keeps its author heading, handle, publish date, capture date, canonical X URL, body text, external links, and quoted post context—separated cleanly with horizontal rules (<code>---</code>).</li>
       <li><strong>Byte + multilingual word budgeting</strong>: Each part stays under 512 KB UTF-8 bytes and 30,000 words (counting both CJK characters and Latin words accurately), so Chinese, Japanese, Korean, and English bookmarks chunk cleanly without silent truncation.</li>
-      <li><strong>Safe splitting for mega-posts</strong>: If a single long-form X article or post exceeds a chunk limit, MarkVault splits it cleanly on paragraph/word boundaries while repeating the author header and URL on each excerpt so NotebookLM never loses attribution.</li>
+      <li><strong>Safe splitting for mega-posts</strong>: If a single long-form X article or post exceeds a chunk limit, PostCrate splits it cleanly on paragraph/word boundaries while repeating the author header and URL on each excerpt so NotebookLM never loses attribution.</li>
       <li><strong>Topic-filtered bundles</strong>: Filter your local library by keyword, author, or date before exporting if you want separate notebooks (e.g., “AI infra bookmarks 2026” vs “Design inspiration”).</li>
     </ul>
 
     <h2>3-step workflow</h2>
     <ol>
-      <li><strong>Capture locally</strong> on <code>x.com/i/bookmarks</code> with MarkVault in Chrome.</li>
-      <li><strong>Export</strong> <em>NotebookLM Source ZIP</em> (<code>markvault-YYYY-MM-DD-notebooklm.zip</code>) and unzip it on your computer.</li>
+      <li><strong>Capture locally</strong> on <code>x.com/i/bookmarks</code> with PostCrate in Chrome.</li>
+      <li><strong>Export</strong> <em>NotebookLM Source ZIP</em> (<code>postcrate-YYYY-MM-DD-notebooklm.zip</code>) and unzip it on your computer.</li>
       <li><strong>Add sources in NotebookLM</strong>: create a notebook, click <em>Add sources</em>, and upload <code>notebooklm-part-01.md</code>, <code>notebooklm-part-02.md</code>, etc. (Note: once you upload extracted files to NotebookLM, Google processes those uploaded copies under NotebookLM’s own privacy terms.)</li>
     </ol>
 
@@ -84,12 +84,12 @@
       <li><em>“Find posts by a specific author or topic and synthesize an actionable checklist I can apply this week.”</em></li>
     </ul>
 
-    <p><a class="cta" href="https://chromewebstore.google.com/detail/ehomhgpliodnaonkccplnejhligfilco" target="_blank" rel="noopener noreferrer">Add MarkVault to Chrome — Free</a> &nbsp; <a class="cta secondary" href="https://www.creem.io/product/prod_1fZkxKFXcorJGZPtc4DOPk?discount_code=EARLYBIRD" target="_blank" rel="noopener noreferrer">Buy Pro ($9 once)</a> &nbsp; <a href="/x-bookmarks-exporter-no-subscription">Next: Local vs subscriptions</a></p>
+    <p><a class="cta" href="https://chromewebstore.google.com/detail/ehomhgpliodnaonkccplnejhligfilco" target="_blank" rel="noopener noreferrer">Add PostCrate to Chrome — Free</a> &nbsp; <a class="cta secondary" href="https://www.creem.io/product/prod_1fZkxKFXcorJGZPtc4DOPk?discount_code=EARLYBIRD" target="_blank" rel="noopener noreferrer">Buy Pro ($9 once)</a> &nbsp; <a href="/x-bookmarks-exporter-no-subscription">Next: Local vs subscriptions</a></p>
   </main>
 
   <footer>
     <div class="wrap">
-      <small>MarkVault — Local-first X Bookmarks Exporter for Chrome.</small>
+      <small>PostCrate — Local-first X Bookmarks Exporter for Chrome.</small>
       <div class="nav-links">
         <a href="/">Home</a>
         <a href="/privacy">Privacy policy</a>

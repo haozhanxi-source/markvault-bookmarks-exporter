@@ -4,30 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>How to Export X (Twitter) Bookmarks to Obsidian Without a Subscription — MarkVault</title>
+  <title>How to Export X (Twitter) Bookmarks to Obsidian Without a Subscription — PostCrate</title>
   <meta name="description" content="Step-by-step guide to exporting X bookmarks into an Obsidian Vault ZIP with one Markdown note per post, YAML frontmatter, quoted posts, and _Index.md—locally in Chrome with no monthly subscription.">
   <link rel="canonical" href="https://markvault.xihaozhan.trade/export-x-bookmarks-to-obsidian">
   <meta property="og:type" content="article">
   <meta property="og:title" content="How to Export X Bookmarks to Obsidian (Local-First, No Subscription)">
-  <meta property="og:description" content="Turn your X bookmarks into plain Markdown notes with YAML frontmatter and _Index.md in Chrome using MarkVault.">
+  <meta property="og:description" content="Turn your X bookmarks into plain Markdown notes with YAML frontmatter and _Index.md in Chrome using PostCrate.">
   <meta property="og:url" content="https://markvault.xihaozhan.trade/export-x-bookmarks-to-obsidian">
   <link rel="stylesheet" href="./site.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "name": "How to Export X Bookmarks to an Obsidian Vault with MarkVault",
+    "name": "How to Export X Bookmarks to an Obsidian Vault with PostCrate",
     "description": "Capture X (Twitter) bookmarks locally in Chrome and export them as an Obsidian-ready ZIP of Markdown notes with YAML frontmatter and an index file.",
     "step": [
       {
         "@type": "HowToStep",
-        "name": "Open X Bookmarks and launch MarkVault",
-        "text": "Navigate to https://x.com/i/bookmarks in Chrome and click the MarkVault toolbar icon to open the side panel."
+        "name": "Open X Bookmarks and launch PostCrate",
+        "text": "Navigate to https://x.com/i/bookmarks in Chrome and click the PostCrate toolbar icon to open the side panel."
       },
       {
         "@type": "HowToStep",
         "name": "Capture bookmarks locally",
-        "text": "Enable Save as I scroll or run user-controlled Auto-scroll so MarkVault indexes your bookmarks into local browser IndexedDB."
+        "text": "Enable Save as I scroll or run user-controlled Auto-scroll so PostCrate indexes your bookmarks into local browser IndexedDB."
       },
       {
         "@type": "HowToStep",
@@ -37,7 +37,7 @@
       {
         "@type": "HowToStep",
         "name": "Download Obsidian Vault ZIP and unzip into your vault",
-        "text": "Select Obsidian Vault ZIP and click Download. Unzip markvault-YYYY-MM-DD-obsidian.zip into your Obsidian vault folder (for example, Inbox/X-Bookmarks/)."
+        "text": "Select Obsidian Vault ZIP and click Download. Unzip postcrate-YYYY-MM-DD-obsidian.zip into your Obsidian vault folder (for example, Inbox/X-Bookmarks/)."
       }
     ]
   }
@@ -46,7 +46,7 @@
 <body>
   <header>
     <nav class="wrap" aria-label="Primary">
-      <a class="wordmark" href="/">MarkVault</a>
+      <a class="wordmark" href="/">PostCrate</a>
       <div class="nav-links">
         <a href="/#plans">Plans</a>
         <a href="/#compare">Compare</a>
@@ -59,15 +59,15 @@
   <main class="wrap article-wrap">
     <p class="breadcrumb"><a href="/">Home</a> / Export X bookmarks to Obsidian</p>
     <h1>How to export X bookmarks to an Obsidian vault without a subscription</h1>
-    <p>Most X bookmark exporters lock Obsidian export behind a $5–$10/month cloud sync plan and ask for account access to store your posts on their servers. If you already use Obsidian because you want plain local Markdown files you own forever, <strong>MarkVault</strong> keeps the entire pipeline local inside Chrome.</p>
+    <p>Most X bookmark exporters lock Obsidian export behind a $5–$10/month cloud sync plan and ask for account access to store your posts on their servers. If you already use Obsidian because you want plain local Markdown files you own forever, <strong>PostCrate</strong> keeps the entire pipeline local inside Chrome.</p>
 
     <div class="callout">
       <strong>Short answer:</strong>
-      <p>Install MarkVault in Chrome, open <code>x.com/i/bookmarks</code>, capture posts to your local IndexedDB library, and export <strong>Obsidian Vault ZIP</strong> (Pro, $9 early bird one-time; regular $14.90) to get one Markdown note per post with YAML frontmatter plus an <code>_Index.md</code> file. Free exports up to 50 posts at a time as a single combined Markdown file.</p>
+      <p>Install PostCrate in Chrome, open <code>x.com/i/bookmarks</code>, capture posts to your local IndexedDB library, and export <strong>Obsidian Vault ZIP</strong> (Pro, $9 early bird one-time; regular $14.90) to get one Markdown note per post with YAML frontmatter plus an <code>_Index.md</code> file. Free exports up to 50 posts at a time as a single combined Markdown file.</p>
     </div>
 
     <h2>What the Obsidian Vault ZIP actually contains</h2>
-    <p>When you download <code>markvault-YYYY-MM-DD-obsidian.zip</code>, you get a clean folder of plain UTF-8 Markdown files ready to drop into any existing Obsidian vault or open directly as a standalone vault:</p>
+    <p>When you download <code>postcrate-YYYY-MM-DD-obsidian.zip</code>, you get a clean folder of plain UTF-8 Markdown files ready to drop into any existing Obsidian vault or open directly as a standalone vault:</p>
     <ul>
       <li><code>_Index.md</code> — A clickable list of every exported post formatted as <code>- [Author (YYYY-MM-DD)](post-&lt;tweetId&gt;.md)</code>.</li>
       <li><code>post-&lt;tweetId&gt;.md</code> — One note per bookmarked post, keyed by stable tweet ID so re-exporting never creates random duplicate filenames.</li>
@@ -75,7 +75,7 @@
       <li><strong>Preserved context</strong> — Escaped post text, original post URL, external links, media URLs, publish/capture timestamps, and nested <code>### Quoted post by ...</code> sections when a bookmark quotes another post.</li>
     </ul>
 
-    <h2>Exact sample note generated by MarkVault</h2>
+    <h2>Exact sample note generated by PostCrate</h2>
     <pre><code>---
 id: "1892345678901234567"
 author: "Example Author"
@@ -83,7 +83,7 @@ handle: "examplehandle"
 date: "2026-11-18T14:22:00.000Z"
 url: "https://x.com/examplehandle/status/1892345678901234567"
 source: "x-bookmarks"
-tags: [markvault, x-bookmark]
+tags: [postcrate, x-bookmark]
 ---
 
 ## Example Author
@@ -102,27 +102,27 @@ Link: &lt;https://example.com/article&gt;</code></pre>
 
     <h2>4-step workflow</h2>
     <ol>
-      <li><strong>Open your X Bookmarks page</strong> (<code>https://x.com/i/bookmarks</code>) and click the MarkVault icon to open the Chrome side panel.</li>
+      <li><strong>Open your X Bookmarks page</strong> (<code>https://x.com/i/bookmarks</code>) and click the PostCrate icon to open the Chrome side panel.</li>
       <li><strong>Capture locally</strong>: turn on <em>Save as I scroll</em> while browsing, or click <em>Auto-scroll</em> (pause or stop anytime) to pull older bookmarks into Chrome’s local IndexedDB.</li>
       <li><strong>Filter or pick incremental mode</strong>: narrow by keyword, author, date, links, or media—or check <em>Only posts not downloaded before (Pro)</em> so weekly backups export only newly bookmarked posts.</li>
       <li><strong>Unzip into Obsidian</strong>: choose <em>Obsidian Vault ZIP</em>, click <em>Download</em>, and unzip the archive into a folder like <code>Inbox/X-Bookmarks/</code> inside your vault.</li>
     </ol>
 
     <h2>Why incremental export matters for Obsidian users</h2>
-    <p>Once your initial archive is inside Obsidian, you probably add notes, tags, or links to those files. MarkVault’s incremental option stamps <code>exportedAt</code> only after Chrome confirms the ZIP download finished—so each week you export only the new bookmarks without overwriting notes you already edited.</p>
+    <p>Once your initial archive is inside Obsidian, you probably add notes, tags, or links to those files. PostCrate’s incremental option stamps <code>exportedAt</code> only after Chrome confirms the ZIP download finished—so each week you export only the new bookmarks without overwriting notes you already edited.</p>
 
-    <h2>Honest tradeoffs to know before choosing MarkVault</h2>
+    <h2>Honest tradeoffs to know before choosing PostCrate</h2>
     <ul>
-      <li><strong>No background cloud sync</strong>: MarkVault runs on desktop Chrome/Chromium. If you want your notes synced to Obsidian mobile, drop the exported folder into your vault and let Obsidian Sync, iCloud, Syncthing, or Git handle sync.</li>
+      <li><strong>No background cloud sync</strong>: PostCrate runs on desktop Chrome/Chromium. If you want your notes synced to Obsidian mobile, drop the exported folder into your vault and let Obsidian Sync, iCloud, Syncthing, or Git handle sync.</li>
       <li><strong>Media URLs, not mirrored video files</strong>: Notes preserve canonical media URLs rather than downloading gigabytes of video binaries into your vault.</li>
     </ul>
 
-    <p><a class="cta" href="https://chromewebstore.google.com/detail/ehomhgpliodnaonkccplnejhligfilco" target="_blank" rel="noopener noreferrer">Add MarkVault to Chrome — Free</a> &nbsp; <a class="cta secondary" href="https://www.creem.io/product/prod_1fZkxKFXcorJGZPtc4DOPk?discount_code=EARLYBIRD" target="_blank" rel="noopener noreferrer">Buy Pro ($9 once)</a> &nbsp; <a href="/export-x-bookmarks-to-notebooklm">Next: NotebookLM guide</a></p>
+    <p><a class="cta" href="https://chromewebstore.google.com/detail/ehomhgpliodnaonkccplnejhligfilco" target="_blank" rel="noopener noreferrer">Add PostCrate to Chrome — Free</a> &nbsp; <a class="cta secondary" href="https://www.creem.io/product/prod_1fZkxKFXcorJGZPtc4DOPk?discount_code=EARLYBIRD" target="_blank" rel="noopener noreferrer">Buy Pro ($9 once)</a> &nbsp; <a href="/export-x-bookmarks-to-notebooklm">Next: NotebookLM guide</a></p>
   </main>
 
   <footer>
     <div class="wrap">
-      <small>MarkVault — Local-first X Bookmarks Exporter for Chrome.</small>
+      <small>PostCrate — Local-first X Bookmarks Exporter for Chrome.</small>
       <div class="nav-links">
         <a href="/">Home</a>
         <a href="/privacy">Privacy policy</a>
